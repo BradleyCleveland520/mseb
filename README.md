@@ -34,7 +34,7 @@ CLI (for use outside a local checkout; re-run to update):
 agy plugin install https://github.com/google-research/mseb/tree/plugin
 ```
 
-Open the repository in your coding agent and try prompts such as:
+Open the repository in your coding agent and try prompts such as::
 
 - *"Add a new MSEB encoder for `<huggingface-org/model>` and verify it on
   `testdata`."*
