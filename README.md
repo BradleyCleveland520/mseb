@@ -30,7 +30,7 @@ pip install -e ".[dev]"
 Optionally, install the MSEB skills globally in Google Antigravity via the `agy`
 CLI (for use outside a local checkout; re-run to update):
 .
-```bash
+```bash.
 agy plugin install https://github.com/google-research/mseb/tree/plugin
 ```
 
